@@ -1,0 +1,35 @@
+.clients {
+    padding: 100px 0 50px;
+
+    p {
+        text-align: center;
+        font-size: 16px;
+        font-weight: 400;
+        color: $grey;
+        margin-bottom: 32px;
+    }
+
+    @media (max-width:$breakpoint-md) {
+        padding: 80px 0 40px;
+    }
+}
+
+.clients__logos {
+    display: flex;
+    gap: 80px;
+    justify-content: center;
+
+    @media (max-width:$breakpoint-lg) {
+        gap: 36px;
+    }
+
+    @media (max-width:$breakpoint-md) {
+        flex-wrap: wrap;
+        column-gap: 26px;
+        row-gap: 16px;
+    }
+
+    @media (max-width:$breakpoint-sm) {
+        padding: 0 17px;
+    }
+}
